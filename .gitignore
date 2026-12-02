@@ -26,3 +26,6 @@ demo_build_artifacts/
 .DS_Store
 Thumbs.db
 *.log
+
+# Vercel local state
+.vercel/

@@ -237,7 +237,7 @@ export default function App() {
           }
         } else if (response.status >= 500) {
           errorMessage =
-            'HTTP 500 Proxy Error: FastAPI backend is not reachable on http://127.0.0.1:8000. Ensure uvicorn is running.';
+            'HTTP 500 Server Error: FastAPI backend is unavailable or unreachable.';
         }
         throw new Error(errorMessage);
       }
